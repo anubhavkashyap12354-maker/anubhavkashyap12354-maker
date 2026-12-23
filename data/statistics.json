@@ -1,19 +1,19 @@
 {
   "version": 1,
   "login": "anubhavkashyap12354-maker",
-  "attemptedAt": "2026-12-23T15:27:26.924Z",
+  "attemptedAt": "2026-12-23T18:39:50.146Z",
   "account": {
     "data": {
-      "publicRepos": 12,
-      "originals": 9,
-      "stars": 1,
+      "publicRepos": 14,
+      "originals": 10,
+      "stars": 3,
       "followers": 3,
       "following": 3,
-      "totalBytes": 2117520,
+      "totalBytes": 2231382,
       "languages": [
         {
           "name": "Python",
-          "bytes": 872171
+          "bytes": 874930
         },
         {
           "name": "TypeScript",
@@ -21,11 +21,11 @@
         },
         {
           "name": "JavaScript",
-          "bytes": 412652
+          "bytes": 513460
         },
         {
           "name": "HTML",
-          "bytes": 124122
+          "bytes": 134417
         },
         {
           "name": "CSS",
@@ -79,14 +79,14 @@
         }
       ]
     },
-    "asOf": "2026-12-23T15:27:26.924Z",
+    "asOf": "2026-12-23T18:39:50.146Z",
     "stale": false
   },
-  "calendar": {
+  "graph": {
     "data": {
       "from": "2025-12-24",
       "to": "2026-12-23",
-      "total": 49,
+      "total": 57,
       "current": 2,
       "longest": 2,
       "daily": [
@@ -454,21 +454,14 @@
         0,
         0,
         3,
-        1
+        9
       ],
-      "source": "Public calendar"
-    },
-    "asOf": "2026-12-23T15:27:26.924Z",
-    "stale": false
-  },
-  "search": {
-    "data": {
-      "from": "2025-12-24",
-      "to": "2026-12-23",
+      "source": "GraphQL",
+      "commits": 35,
       "prs": 0,
       "issues": 0
     },
-    "asOf": "2026-12-23T15:27:26.924Z",
+    "asOf": "2026-12-23T18:39:50.146Z",
     "stale": false
   }
 }
