@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrix • Local preview</title>
+<style>
+body{background:#050805;color:#d4ffe0;margin:0;font:16px monospace}
+nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;padding:20px;background:#08120b}
+button,select{background:#08120b;color:#00ff41;border:1px solid #164b25;padding:8px;font:inherit}
+main{margin:24px auto;width:100%;max-width:1080px}img{display:block;width:100%;margin-bottom:12px}
+</style>
+<nav><select aria-label="Width"><option value="1080">Auto</option><option>360</option><option>768</option><option>1280</option></select>
+<button id="mode">Show static</button><button id="theme">Light surround</button><button id="replay">Replay</button></nav>
+<main><img alt="Anubhav Kashyap — Software Developer | AI Engineering | System Builder"><img alt="Developer identity"></main>
+<script>
+const main=document.querySelector('main'),size=document.querySelector('select')
+const [hero,terminal]=document.images
+let still=false,light=false
+function draw(){
+ const suffix=main.clientWidth<670?'-mobile.svg':'.svg'
+ const base='assets/generated/'
+ hero.src=base+'hero'+(still?'-static':'')+suffix
+ terminal.src=base+'terminal'+suffix
+}
+size.onchange=()=>main.style.maxWidth=size.value+'px'
+document.querySelector('#mode').onclick=e=>{still=!still;e.target.textContent=still?'Show animated':'Show static';draw()}
+document.querySelector('#theme').onclick=e=>{light=!light;document.body.style.background=light?'white':'';e.target.textContent=light?'Dark surround':'Light surround'}
+document.querySelector('#replay').onclick=()=>{hero.src=hero.src.split('?')[0]+'?t='+Date.now()}
+new ResizeObserver(draw).observe(main)
+</script></html>

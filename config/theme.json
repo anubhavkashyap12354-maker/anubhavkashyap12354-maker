@@ -1,0 +1,6 @@
+{
+  "bg":"#050805", "panel":"#08120B", "deep":"#003B12", "green":"#008F11",
+  "neon":"#00FF41", "text":"#D4FFE0", "muted":"#6B9F78", "border":"#164B25",
+  "font":"Consolas, 'Liberation Mono', 'Courier New', monospace",
+  "cycle":13
+}

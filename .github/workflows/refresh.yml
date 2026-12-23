@@ -1,0 +1,72 @@
+name: Refresh Matrix intelligence
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: matrix-profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch) && github.repository == 'anubhavkashyap12354-maker/anubhavkashyap12354-maker' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    outputs:
+      snapshot: ${{ steps.fetch.outputs.snapshot }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Collect public statistics and validate candidate
+        id: fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node src/refresh.mjs --collect
+      - run: npm test
+
+  publish:
+    needs: collect
+    if: needs.collect.outputs.snapshot != ''
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Validate snapshot and regenerate only data graphics
+        env:
+          MATRIX_SNAPSHOT: ${{ needs.collect.outputs.snapshot }}
+        run: node src/refresh.mjs --apply
+      - run: npm test
+      - name: Stage approved outputs only
+        id: stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- data/statistics.json assets/generated/{summary,towers,repositories,matrix,languages,activity,city}{,-mobile}.svg
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --quiet
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub statistics'
+          echo 'ready=true' >> "$GITHUB_OUTPUT"
+      - name: Push without force to the original default branch
+        if: steps.stage.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin "HEAD:$GITHUB_REF"

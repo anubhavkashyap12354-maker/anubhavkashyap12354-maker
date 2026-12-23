@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrix • GitHub statistics</title>
+<style>
+body{background:#050805;color:#d4ffe0;font:16px monospace;margin:0}
+main{width:100%;max-width:1080px;margin:auto}img{width:100%;display:block;margin-bottom:14px}
+nav{display:flex;justify-content:center;gap:14px;padding:12px}
+button{background:#08120b;color:#00ff41;border:1px solid #164b25;padding:8px;font:inherit}
+</style>
+<main><nav><button onclick="location.reload()">Replay</button><button id="size">Mobile layout</button></nav>
+<img alt="Data towers"><img alt="Activity log"><img alt="Repository activity"></main>
+<script>
+const panel=document.querySelector('main')
+document.querySelector('#size').onclick=e=>{
+ const mobile=panel.style.maxWidth!=='440px'
+ panel.style.maxWidth=mobile?'440px':'1080px'
+ e.target.textContent=mobile?'Auto layout':'Mobile layout'
+}
+new ResizeObserver(()=>{
+ const suffix=panel.clientWidth<720?'-mobile.svg':'.svg'
+ Array.from(document.images).forEach((img,i)=>img.src='assets/generated/'+['towers','summary','repositories'][i]+suffix)
+}).observe(panel)
+</script></html>

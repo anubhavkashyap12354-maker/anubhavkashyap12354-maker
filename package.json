@@ -1,0 +1,21 @@
+{
+  "name":"matrix-digital-code-universe",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=24"},
+  "scripts":{
+    "dev":"npm run build && npm run preview",
+    "generate":"npm run build",
+    "check":"npm run build && npm test",
+    "stats:dry":"node src/refresh.mjs --dry-run",
+    "links":"node src/links.mjs",
+    "build":"node src/build.mjs && node src/render-stats.mjs && node src/render-intelligence.mjs && node src/render-directory.mjs",
+    "render:directory":"node src/render-directory.mjs",
+    "render:intelligence":"node src/render-intelligence.mjs",
+    "preview":"node src/preview.mjs",
+    "stats":"node src/refresh.mjs",
+    "render:stats":"node src/render-stats.mjs",
+    "validate":"python test/validate.py",
+    "test":"node --test && npm run validate"
+  }
+}

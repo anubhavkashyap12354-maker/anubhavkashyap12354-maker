@@ -1,0 +1,62 @@
+{
+  "featured": [
+    {
+      "repo": "FileSentinel",
+      "name": "FileSentinel",
+      "asset": "filesentinel",
+      "description": [
+        "Monitors Linux file access and",
+        "stores sessions for later review."
+      ],
+      "stack": [
+        "C",
+        "inotify",
+        "Flask",
+        "SQLite"
+      ]
+    },
+    {
+      "repo": "employee-management-system",
+      "name": "People EMS",
+      "asset": "people-ems",
+      "description": [
+        "Organizes employee records, roles,",
+        "departments and salaries."
+      ],
+      "stack": [
+        "React",
+        "FastAPI",
+        "SQLAlchemy"
+      ]
+    },
+    {
+      "repo": "PayPilot",
+      "name": "PayPilot",
+      "asset": "paypilot",
+      "description": [
+        "Pairs PayPal Sandbox checkout with",
+        "AI-assisted payment analytics."
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Gemini"
+      ]
+    },
+    {
+      "repo": "reservoir-forecasting-backend",
+      "name": "Reservoir Forecasting",
+      "asset": "reservoir",
+      "description": [
+        "Uses LSTMs to forecast reservoir",
+        "storage one and seven days ahead."
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "FastAPI"
+      ]
+    }
+  ]
+}

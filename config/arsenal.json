@@ -1,0 +1,47 @@
+{
+  "categories": [
+    [
+      "Programming languages",
+      "Python",
+      "C",
+      "C++",
+      "SQL",
+      "JavaScript",
+      "TypeScript"
+    ],
+    [
+      "Frontend engineering",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Three.js"
+    ],
+    [
+      "Backend & runtime",
+      "Node.js",
+      "Flask",
+      "FastAPI"
+    ],
+    [
+      "Data infrastructure",
+      "MySQL",
+      "Supabase",
+      "SQLAlchemy"
+    ],
+    [
+      "AI & machine learning",
+      "PyTorch",
+      "Gemini"
+    ],
+    [
+      "Developer tools",
+      "Git",
+      "GitHub"
+    ]
+  ],
+  "suppliedOnly": [
+    "C++",
+    "Three.js",
+    "MySQL"
+  ]
+}

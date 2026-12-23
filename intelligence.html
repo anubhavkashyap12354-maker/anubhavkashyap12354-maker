@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matrix • Contribution and language intelligence</title>
+<style>
+body{margin:0;background:#050805;color:#d4ffe0;font:16px monospace}
+main{max-width:1080px;margin:auto}main.narrow{max-width:440px}
+img{display:block;width:100%;margin-bottom:16px}
+nav{display:flex;justify-content:center;gap:10px;padding:16px;flex-wrap:wrap}
+button,a{font:inherit;background:#08120b;color:#00ff41;padding:8px;border:1px solid #164b25}
+details{margin-bottom:16px}summary{padding:12px;cursor:pointer;color:#00ff41}
+</style>
+<main>
+<nav><button onclick="location.reload()">Replay</button><button id="size">Mobile layout</button><a href="assets/generated/city.svg">Full-size 3D</a></nav>
+<img alt="Contribution calendar">
+<details open><summary>Isometric contribution grid</summary><img src="assets/generated/city.svg" alt="Isometric daily contributions"></details>
+<img alt="Repository languages by bytes"><img alt="Monthly contributions and recent pushes">
+</main>
+<script>
+const main=document.querySelector('main')
+document.querySelector('#size').onclick=e=>e.target.textContent=main.classList.toggle('narrow')?'Auto layout':'Mobile layout'
+let last
+new ResizeObserver(()=>{
+ const suffix=main.clientWidth<720?'-mobile.svg':'.svg'
+ if(last===suffix)return
+ last=suffix
+ ;['matrix','city','languages','activity'].forEach((name,i)=>{document.images[i].src='assets/generated/'+name+suffix})
+}).observe(main)
+</script></html>

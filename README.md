@@ -2,16 +2,16 @@
 
 ![Developer Terminal](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/terminal.svg)
 
-![GitHub Intelligence](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/summary.svg)
+![GitHub Intelligence](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/summary.svg)
 
-![Account Activity](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/towers.svg)
+![Account Activity](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/towers.svg)
 
-![Contribution Matrix](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/matrix.svg)
+![Contribution Matrix](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/matrix.svg)
 
 <details>
 <summary>ISOMETRIC CONTRIBUTION GRID</summary>
 
-![Contribution City](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/city.svg)
+![Contribution City](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/city.svg)
 
 </details>
 
@@ -41,14 +41,14 @@
 
 </p>
 
-![Language Intelligence](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/languages.svg)
+![Language Intelligence](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/languages.svg)
 
-![Repository Activity](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/activity.svg)
+![Repository Activity](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/activity.svg)
 
 <details>
 <summary>REPOSITORY ACTIVITY SUMMARY</summary>
 
-![Repositories](https://raw.githubusercontent.com/anubhavkashyap12354-maker/matrix-digital-code-universe/main/assets/generated/repositories.svg)
+![Repositories](https://raw.githubusercontent.com/anubhavkashyap12354-maker/anubhavkashyap12354-maker/main/assets/generated/repositories.svg)
 
 </details>
 
