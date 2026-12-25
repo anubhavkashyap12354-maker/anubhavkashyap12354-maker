@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="1721" viewBox="0 0 440 1721" role="img" aria-labelledby="title desc">
-<title id="title">GitHub data towers</title><desc id="desc">PUBLIC REPOS 15, ORIGINALS 11, STARS 4, FOLLOWERS 4, FOLLOWING 4, CONTRIBUTIONS 61, STREAK · DAYS 3, BEST · DAYS 3, PRs OPENED 0, ISSUES OPENED 0, COMMIT CONTRIB. 38. Account snapshot · 2026-12-24 22:55 UTC. Stars · public originals only. Calendar · 2025-12-25 — 2026-12-24. GraphQL PRs/issues · 2025-12-25 — 2026-12-24. Commit activity · 2025-12-25 — 2026-12-24</desc>
-<style>@media (prefers-reduced-motion:no-preference){[style^="--cue:"]{animation:var(--cue) 13s infinite}@keyframes k0{0%,9.0769%,100%{transform:translateY(6px);opacity:0}11.0769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k1{0%,9.7385%,100%{transform:translateY(6px);opacity:0}11.7385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k2{0%,10.4%,100%{transform:translateY(6px);opacity:0}12.4%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k3{0%,11.0615%,100%{transform:translateY(6px);opacity:0}13.0615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k4{0%,11.7231%,100%{transform:translateY(6px);opacity:0}13.7231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k5{0%,12.3846%,100%{transform:translateY(6px);opacity:0}14.3846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k6{0%,13.0462%,100%{transform:translateY(6px);opacity:0}15.0462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k7{0%,13.7077%,100%{transform:translateY(6px);opacity:0}15.7077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k8{0%,14.3692%,100%{transform:translateY(6px);opacity:0}16.3692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k9{0%,9.78%,100%{opacity:0}9.0769%{opacity:1}}@keyframes k10{0%,10.4831%,100%{opacity:0}9.78%{opacity:1}}@keyframes k11{0%,11.1862%,100%{opacity:0}10.4831%{opacity:1}}@keyframes k12{0%,11.8892%,100%{opacity:0}11.1862%{opacity:1}}@keyframes k13{0%,12.5923%,100%{opacity:0}11.8892%{opacity:1}}@keyframes k14{0%,13.2954%,100%{opacity:0}12.5923%{opacity:1}}@keyframes k15{0%,13.9985%,100%{opacity:0}13.2954%{opacity:1}}@keyframes k16{0%,14.7015%,100%{opacity:0}13.9985%{opacity:1}}@keyframes k17{0%,15.4046%,100%{opacity:0}14.7015%{opacity:1}}@keyframes k18{0%,16.1077%,100%{opacity:0}15.4046%{opacity:1}}@keyframes k19{0%,6.6154%,16.1077%,100%{opacity:1}9.0769%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k20{0%,10.1154%,100%{transform:translateY(6px);opacity:0}12.1154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k21{0%,10.7769%,100%{transform:translateY(6px);opacity:0}12.7769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k22{0%,11.4385%,100%{transform:translateY(6px);opacity:0}13.4385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k23{0%,12.1%,100%{transform:translateY(6px);opacity:0}14.1%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k24{0%,12.7615%,100%{transform:translateY(6px);opacity:0}14.7615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k25{0%,13.4231%,100%{transform:translateY(6px);opacity:0}15.4231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k26{0%,14.0846%,100%{transform:translateY(6px);opacity:0}16.0846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k27{0%,14.7462%,100%{transform:translateY(6px);opacity:0}16.7462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k28{0%,10.7523%,100%{opacity:0}10.1154%{opacity:1}}@keyframes k29{0%,11.3892%,100%{opacity:0}10.7523%{opacity:1}}@keyframes k30{0%,12.0262%,100%{opacity:0}11.3892%{opacity:1}}@keyframes k31{0%,12.6631%,100%{opacity:0}12.0262%{opacity:1}}@keyframes k32{0%,13.3%,100%{opacity:0}12.6631%{opacity:1}}@keyframes k33{0%,13.9369%,100%{opacity:0}13.3%{opacity:1}}@keyframes k34{0%,14.5738%,100%{opacity:0}13.9369%{opacity:1}}@keyframes k35{0%,15.2108%,100%{opacity:0}14.5738%{opacity:1}}@keyframes k36{0%,15.8477%,100%{opacity:0}15.2108%{opacity:1}}@keyframes k37{0%,16.4846%,100%{opacity:0}15.8477%{opacity:1}}@keyframes k38{0%,7.6538%,16.4846%,100%{opacity:1}10.1154%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k39{0%,11.1538%,100%{transform:translateY(6px);opacity:0}13.1538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k40{0%,11.8154%,100%{transform:translateY(6px);opacity:0}13.8154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k41{0%,12.4769%,100%{transform:translateY(6px);opacity:0}14.4769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k42{0%,13.1385%,100%{transform:translateY(6px);opacity:0}15.1385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k43{0%,13.8%,100%{transform:translateY(6px);opacity:0}15.8%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k44{0%,12.25%,100%{opacity:0}11.1538%{opacity:1}}@keyframes k45{0%,13.3462%,100%{opacity:0}12.25%{opacity:1}}@keyframes k46{0%,14.4423%,100%{opacity:0}13.3462%{opacity:1}}@keyframes k47{0%,15.5385%,100%{opacity:0}14.4423%{opacity:1}}@keyframes k48{0%,8.6923%,15.5385%,100%{opacity:1}11.1538%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k49{0%,12.1923%,100%{transform:translateY(6px);opacity:0}14.1923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k50{0%,12.8538%,100%{transform:translateY(6px);opacity:0}14.8538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k51{0%,13.5154%,100%{transform:translateY(6px);opacity:0}15.5154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k52{0%,14.1769%,100%{transform:translateY(6px);opacity:0}16.1769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k53{0%,14.8385%,100%{transform:translateY(6px);opacity:0}16.8385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k54{0%,13.2885%,100%{opacity:0}12.1923%{opacity:1}}@keyframes k55{0%,14.3846%,100%{opacity:0}13.2885%{opacity:1}}@keyframes k56{0%,15.4808%,100%{opacity:0}14.3846%{opacity:1}}@keyframes k57{0%,16.5769%,100%{opacity:0}15.4808%{opacity:1}}@keyframes k58{0%,9.7308%,16.5769%,100%{opacity:1}12.1923%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k59{0%,13.2308%,100%{transform:translateY(6px);opacity:0}15.2308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k60{0%,13.8923%,100%{transform:translateY(6px);opacity:0}15.8923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k61{0%,14.5538%,100%{transform:translateY(6px);opacity:0}16.5538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k62{0%,15.2154%,100%{transform:translateY(6px);opacity:0}17.2154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k63{0%,15.8769%,100%{transform:translateY(6px);opacity:0}17.8769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k64{0%,14.3269%,100%{opacity:0}13.2308%{opacity:1}}@keyframes k65{0%,15.4231%,100%{opacity:0}14.3269%{opacity:1}}@keyframes k66{0%,16.5192%,100%{opacity:0}15.4231%{opacity:1}}@keyframes k67{0%,17.6154%,100%{opacity:0}16.5192%{opacity:1}}@keyframes k68{0%,10.7692%,17.6154%,100%{opacity:1}13.2308%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k69{0%,14.2692%,100%{transform:translateY(6px);opacity:0}16.2692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k70{0%,14.9308%,100%{transform:translateY(6px);opacity:0}16.9308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k71{0%,15.5923%,100%{transform:translateY(6px);opacity:0}17.5923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k72{0%,16.2538%,100%{transform:translateY(6px);opacity:0}18.2538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k73{0%,16.9154%,100%{transform:translateY(6px);opacity:0}18.9154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k74{0%,17.5769%,100%{transform:translateY(6px);opacity:0}19.5769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k75{0%,18.2385%,100%{transform:translateY(6px);opacity:0}20.2385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k76{0%,18.9%,100%{transform:translateY(6px);opacity:0}20.9%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k77{0%,19.5615%,100%{transform:translateY(6px);opacity:0}21.5615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k78{0%,20.2231%,100%{transform:translateY(6px);opacity:0}22.2231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k79{0%,20.8846%,100%{transform:translateY(6px);opacity:0}22.8846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k80{0%,21.5462%,100%{transform:translateY(6px);opacity:0}23.5462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k81{0%,15.1708%,100%{opacity:0}14.2692%{opacity:1}}@keyframes k82{0%,16.0723%,100%{opacity:0}15.1708%{opacity:1}}@keyframes k83{0%,16.9738%,100%{opacity:0}16.0723%{opacity:1}}@keyframes k84{0%,17.8754%,100%{opacity:0}16.9738%{opacity:1}}@keyframes k85{0%,18.7769%,100%{opacity:0}17.8754%{opacity:1}}@keyframes k86{0%,19.6785%,100%{opacity:0}18.7769%{opacity:1}}@keyframes k87{0%,20.58%,100%{opacity:0}19.6785%{opacity:1}}@keyframes k88{0%,21.4815%,100%{opacity:0}20.58%{opacity:1}}@keyframes k89{0%,22.3831%,100%{opacity:0}21.4815%{opacity:1}}@keyframes k90{0%,23.2846%,100%{opacity:0}22.3831%{opacity:1}}@keyframes k91{0%,11.8077%,23.2846%,100%{opacity:1}14.2692%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k92{0%,15.3077%,100%{transform:translateY(6px);opacity:0}17.3077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k93{0%,15.9692%,100%{transform:translateY(6px);opacity:0}17.9692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k94{0%,16.6308%,100%{transform:translateY(6px);opacity:0}18.6308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k95{0%,17.2923%,100%{transform:translateY(6px);opacity:0}19.2923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k96{0%,17.9538%,100%{transform:translateY(6px);opacity:0}19.9538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k97{0%,16.7692%,100%{opacity:0}15.3077%{opacity:1}}@keyframes k98{0%,18.2308%,100%{opacity:0}16.7692%{opacity:1}}@keyframes k99{0%,19.6923%,100%{opacity:0}18.2308%{opacity:1}}@keyframes k100{0%,12.8462%,19.6923%,100%{opacity:1}15.3077%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k101{0%,16.3462%,100%{transform:translateY(6px);opacity:0}18.3462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k102{0%,17.0077%,100%{transform:translateY(6px);opacity:0}19.0077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k103{0%,17.6692%,100%{transform:translateY(6px);opacity:0}19.6692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k104{0%,18.3308%,100%{transform:translateY(6px);opacity:0}20.3308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k105{0%,18.9923%,100%{transform:translateY(6px);opacity:0}20.9923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k106{0%,17.8077%,100%{opacity:0}16.3462%{opacity:1}}@keyframes k107{0%,19.2692%,100%{opacity:0}17.8077%{opacity:1}}@keyframes k108{0%,20.7308%,100%{opacity:0}19.2692%{opacity:1}}@keyframes k109{0%,13.8846%,20.7308%,100%{opacity:1}16.3462%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k110{0%,19.4615%,100%{transform:translateY(6px);opacity:0}21.4615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k111{0%,20.1231%,100%{transform:translateY(6px);opacity:0}22.1231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k112{0%,20.7846%,100%{transform:translateY(6px);opacity:0}22.7846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k113{0%,21.4462%,100%{transform:translateY(6px);opacity:0}23.4462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k114{0%,22.1077%,100%{transform:translateY(6px);opacity:0}24.1077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k115{0%,22.7692%,100%{transform:translateY(6px);opacity:0}24.7692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k116{0%,23.4308%,100%{transform:translateY(6px);opacity:0}25.4308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k117{0%,24.0923%,100%{transform:translateY(6px);opacity:0}26.0923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k118{0%,24.7538%,100%{transform:translateY(6px);opacity:0}26.7538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k119{0%,25.4154%,100%{transform:translateY(6px);opacity:0}27.4154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k120{0%,26.0769%,100%{transform:translateY(6px);opacity:0}28.0769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k121{0%,20.2969%,100%{opacity:0}19.4615%{opacity:1}}@keyframes k122{0%,21.1323%,100%{opacity:0}20.2969%{opacity:1}}@keyframes k123{0%,21.9677%,100%{opacity:0}21.1323%{opacity:1}}@keyframes k124{0%,22.8031%,100%{opacity:0}21.9677%{opacity:1}}@keyframes k125{0%,23.6385%,100%{opacity:0}22.8031%{opacity:1}}@keyframes k126{0%,24.4738%,100%{opacity:0}23.6385%{opacity:1}}@keyframes k127{0%,25.3092%,100%{opacity:0}24.4738%{opacity:1}}@keyframes k128{0%,26.1446%,100%{opacity:0}25.3092%{opacity:1}}@keyframes k129{0%,26.98%,100%{opacity:0}26.1446%{opacity:1}}@keyframes k130{0%,27.8154%,100%{opacity:0}26.98%{opacity:1}}@keyframes k131{0%,17%,27.8154%,100%{opacity:1}19.4615%{opacity:0;animation-timing-function:steps(1,end)}}.layer path:last-child{animation:rim 13s infinite}@keyframes rim{0%,46%,92%,100%{opacity:1}65%{opacity:.4}}}</style>
+<title id="title">GitHub data towers</title><desc id="desc">PUBLIC REPOS 15, ORIGINALS 11, STARS 4, FOLLOWERS 4, FOLLOWING 4, CONTRIBUTIONS 66, STREAK · DAYS 4, BEST · DAYS 4, PRs OPENED 0, ISSUES OPENED 0, COMMIT CONTRIB. 43. Account snapshot · 2026-12-25 06:00 UTC. Stars · public originals only. Calendar · 2025-12-26 — 2026-12-25. GraphQL PRs/issues · 2025-12-26 — 2026-12-25. Commit activity · 2025-12-26 — 2026-12-25</desc>
+<style>@media (prefers-reduced-motion:no-preference){[style^="--cue:"]{animation:var(--cue) 13s infinite}@keyframes k0{0%,9.0769%,100%{transform:translateY(6px);opacity:0}11.0769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k1{0%,9.7385%,100%{transform:translateY(6px);opacity:0}11.7385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k2{0%,10.4%,100%{transform:translateY(6px);opacity:0}12.4%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k3{0%,11.0615%,100%{transform:translateY(6px);opacity:0}13.0615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k4{0%,11.7231%,100%{transform:translateY(6px);opacity:0}13.7231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k5{0%,12.3846%,100%{transform:translateY(6px);opacity:0}14.3846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k6{0%,13.0462%,100%{transform:translateY(6px);opacity:0}15.0462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k7{0%,13.7077%,100%{transform:translateY(6px);opacity:0}15.7077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k8{0%,9.7138%,100%{opacity:0}9.0769%{opacity:1}}@keyframes k9{0%,10.3508%,100%{opacity:0}9.7138%{opacity:1}}@keyframes k10{0%,10.9877%,100%{opacity:0}10.3508%{opacity:1}}@keyframes k11{0%,11.6246%,100%{opacity:0}10.9877%{opacity:1}}@keyframes k12{0%,12.2615%,100%{opacity:0}11.6246%{opacity:1}}@keyframes k13{0%,12.8985%,100%{opacity:0}12.2615%{opacity:1}}@keyframes k14{0%,13.5354%,100%{opacity:0}12.8985%{opacity:1}}@keyframes k15{0%,14.1723%,100%{opacity:0}13.5354%{opacity:1}}@keyframes k16{0%,14.8092%,100%{opacity:0}14.1723%{opacity:1}}@keyframes k17{0%,15.4462%,100%{opacity:0}14.8092%{opacity:1}}@keyframes k18{0%,6.6154%,15.4462%,100%{opacity:1}9.0769%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k19{0%,10.1154%,100%{transform:translateY(6px);opacity:0}12.1154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k20{0%,10.7769%,100%{transform:translateY(6px);opacity:0}12.7769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k21{0%,11.4385%,100%{transform:translateY(6px);opacity:0}13.4385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k22{0%,12.1%,100%{transform:translateY(6px);opacity:0}14.1%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k23{0%,12.7615%,100%{transform:translateY(6px);opacity:0}14.7615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k24{0%,13.4231%,100%{transform:translateY(6px);opacity:0}15.4231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k25{0%,14.0846%,100%{transform:translateY(6px);opacity:0}16.0846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k26{0%,14.7462%,100%{transform:translateY(6px);opacity:0}16.7462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k27{0%,10.7523%,100%{opacity:0}10.1154%{opacity:1}}@keyframes k28{0%,11.3892%,100%{opacity:0}10.7523%{opacity:1}}@keyframes k29{0%,12.0262%,100%{opacity:0}11.3892%{opacity:1}}@keyframes k30{0%,12.6631%,100%{opacity:0}12.0262%{opacity:1}}@keyframes k31{0%,13.3%,100%{opacity:0}12.6631%{opacity:1}}@keyframes k32{0%,13.9369%,100%{opacity:0}13.3%{opacity:1}}@keyframes k33{0%,14.5738%,100%{opacity:0}13.9369%{opacity:1}}@keyframes k34{0%,15.2108%,100%{opacity:0}14.5738%{opacity:1}}@keyframes k35{0%,15.8477%,100%{opacity:0}15.2108%{opacity:1}}@keyframes k36{0%,16.4846%,100%{opacity:0}15.8477%{opacity:1}}@keyframes k37{0%,7.6538%,16.4846%,100%{opacity:1}10.1154%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k38{0%,11.1538%,100%{transform:translateY(6px);opacity:0}13.1538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k39{0%,11.8154%,100%{transform:translateY(6px);opacity:0}13.8154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k40{0%,12.4769%,100%{transform:translateY(6px);opacity:0}14.4769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k41{0%,13.1385%,100%{transform:translateY(6px);opacity:0}15.1385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k42{0%,13.8%,100%{transform:translateY(6px);opacity:0}15.8%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k43{0%,12.25%,100%{opacity:0}11.1538%{opacity:1}}@keyframes k44{0%,13.3462%,100%{opacity:0}12.25%{opacity:1}}@keyframes k45{0%,14.4423%,100%{opacity:0}13.3462%{opacity:1}}@keyframes k46{0%,15.5385%,100%{opacity:0}14.4423%{opacity:1}}@keyframes k47{0%,8.6923%,15.5385%,100%{opacity:1}11.1538%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k48{0%,12.1923%,100%{transform:translateY(6px);opacity:0}14.1923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k49{0%,12.8538%,100%{transform:translateY(6px);opacity:0}14.8538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k50{0%,13.5154%,100%{transform:translateY(6px);opacity:0}15.5154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k51{0%,14.1769%,100%{transform:translateY(6px);opacity:0}16.1769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k52{0%,14.8385%,100%{transform:translateY(6px);opacity:0}16.8385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k53{0%,13.2885%,100%{opacity:0}12.1923%{opacity:1}}@keyframes k54{0%,14.3846%,100%{opacity:0}13.2885%{opacity:1}}@keyframes k55{0%,15.4808%,100%{opacity:0}14.3846%{opacity:1}}@keyframes k56{0%,16.5769%,100%{opacity:0}15.4808%{opacity:1}}@keyframes k57{0%,9.7308%,16.5769%,100%{opacity:1}12.1923%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k58{0%,13.2308%,100%{transform:translateY(6px);opacity:0}15.2308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k59{0%,13.8923%,100%{transform:translateY(6px);opacity:0}15.8923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k60{0%,14.5538%,100%{transform:translateY(6px);opacity:0}16.5538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k61{0%,15.2154%,100%{transform:translateY(6px);opacity:0}17.2154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k62{0%,15.8769%,100%{transform:translateY(6px);opacity:0}17.8769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k63{0%,14.3269%,100%{opacity:0}13.2308%{opacity:1}}@keyframes k64{0%,15.4231%,100%{opacity:0}14.3269%{opacity:1}}@keyframes k65{0%,16.5192%,100%{opacity:0}15.4231%{opacity:1}}@keyframes k66{0%,17.6154%,100%{opacity:0}16.5192%{opacity:1}}@keyframes k67{0%,10.7692%,17.6154%,100%{opacity:1}13.2308%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k68{0%,14.2692%,100%{transform:translateY(6px);opacity:0}16.2692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k69{0%,14.9308%,100%{transform:translateY(6px);opacity:0}16.9308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k70{0%,15.5923%,100%{transform:translateY(6px);opacity:0}17.5923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k71{0%,16.2538%,100%{transform:translateY(6px);opacity:0}18.2538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k72{0%,16.9154%,100%{transform:translateY(6px);opacity:0}18.9154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k73{0%,17.5769%,100%{transform:translateY(6px);opacity:0}19.5769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k74{0%,18.2385%,100%{transform:translateY(6px);opacity:0}20.2385%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k75{0%,18.9%,100%{transform:translateY(6px);opacity:0}20.9%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k76{0%,19.5615%,100%{transform:translateY(6px);opacity:0}21.5615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k77{0%,20.2231%,100%{transform:translateY(6px);opacity:0}22.2231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k78{0%,20.8846%,100%{transform:translateY(6px);opacity:0}22.8846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k79{0%,21.5462%,100%{transform:translateY(6px);opacity:0}23.5462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k80{0%,15.1708%,100%{opacity:0}14.2692%{opacity:1}}@keyframes k81{0%,16.0723%,100%{opacity:0}15.1708%{opacity:1}}@keyframes k82{0%,16.9738%,100%{opacity:0}16.0723%{opacity:1}}@keyframes k83{0%,17.8754%,100%{opacity:0}16.9738%{opacity:1}}@keyframes k84{0%,18.7769%,100%{opacity:0}17.8754%{opacity:1}}@keyframes k85{0%,19.6785%,100%{opacity:0}18.7769%{opacity:1}}@keyframes k86{0%,20.58%,100%{opacity:0}19.6785%{opacity:1}}@keyframes k87{0%,21.4815%,100%{opacity:0}20.58%{opacity:1}}@keyframes k88{0%,22.3831%,100%{opacity:0}21.4815%{opacity:1}}@keyframes k89{0%,23.2846%,100%{opacity:0}22.3831%{opacity:1}}@keyframes k90{0%,11.8077%,23.2846%,100%{opacity:1}14.2692%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k91{0%,15.3077%,100%{transform:translateY(6px);opacity:0}17.3077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k92{0%,15.9692%,100%{transform:translateY(6px);opacity:0}17.9692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k93{0%,16.6308%,100%{transform:translateY(6px);opacity:0}18.6308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k94{0%,17.2923%,100%{transform:translateY(6px);opacity:0}19.2923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k95{0%,17.9538%,100%{transform:translateY(6px);opacity:0}19.9538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k96{0%,16.4038%,100%{opacity:0}15.3077%{opacity:1}}@keyframes k97{0%,17.5%,100%{opacity:0}16.4038%{opacity:1}}@keyframes k98{0%,18.5962%,100%{opacity:0}17.5%{opacity:1}}@keyframes k99{0%,19.6923%,100%{opacity:0}18.5962%{opacity:1}}@keyframes k100{0%,12.8462%,19.6923%,100%{opacity:1}15.3077%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k101{0%,16.3462%,100%{transform:translateY(6px);opacity:0}18.3462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k102{0%,17.0077%,100%{transform:translateY(6px);opacity:0}19.0077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k103{0%,17.6692%,100%{transform:translateY(6px);opacity:0}19.6692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k104{0%,18.3308%,100%{transform:translateY(6px);opacity:0}20.3308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k105{0%,18.9923%,100%{transform:translateY(6px);opacity:0}20.9923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k106{0%,17.4423%,100%{opacity:0}16.3462%{opacity:1}}@keyframes k107{0%,18.5385%,100%{opacity:0}17.4423%{opacity:1}}@keyframes k108{0%,19.6346%,100%{opacity:0}18.5385%{opacity:1}}@keyframes k109{0%,20.7308%,100%{opacity:0}19.6346%{opacity:1}}@keyframes k110{0%,13.8846%,20.7308%,100%{opacity:1}16.3462%{opacity:0;animation-timing-function:steps(1,end)}}@keyframes k111{0%,19.4615%,100%{transform:translateY(6px);opacity:0}21.4615%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k112{0%,20.1231%,100%{transform:translateY(6px);opacity:0}22.1231%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k113{0%,20.7846%,100%{transform:translateY(6px);opacity:0}22.7846%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k114{0%,21.4462%,100%{transform:translateY(6px);opacity:0}23.4462%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k115{0%,22.1077%,100%{transform:translateY(6px);opacity:0}24.1077%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k116{0%,22.7692%,100%{transform:translateY(6px);opacity:0}24.7692%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k117{0%,23.4308%,100%{transform:translateY(6px);opacity:0}25.4308%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k118{0%,24.0923%,100%{transform:translateY(6px);opacity:0}26.0923%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k119{0%,24.7538%,100%{transform:translateY(6px);opacity:0}26.7538%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k120{0%,25.4154%,100%{transform:translateY(6px);opacity:0}27.4154%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k121{0%,26.0769%,100%{transform:translateY(6px);opacity:0}28.0769%,92.3077%{transform:translateY(0);opacity:1}}@keyframes k122{0%,20.2969%,100%{opacity:0}19.4615%{opacity:1}}@keyframes k123{0%,21.1323%,100%{opacity:0}20.2969%{opacity:1}}@keyframes k124{0%,21.9677%,100%{opacity:0}21.1323%{opacity:1}}@keyframes k125{0%,22.8031%,100%{opacity:0}21.9677%{opacity:1}}@keyframes k126{0%,23.6385%,100%{opacity:0}22.8031%{opacity:1}}@keyframes k127{0%,24.4738%,100%{opacity:0}23.6385%{opacity:1}}@keyframes k128{0%,25.3092%,100%{opacity:0}24.4738%{opacity:1}}@keyframes k129{0%,26.1446%,100%{opacity:0}25.3092%{opacity:1}}@keyframes k130{0%,26.98%,100%{opacity:0}26.1446%{opacity:1}}@keyframes k131{0%,27.8154%,100%{opacity:0}26.98%{opacity:1}}@keyframes k132{0%,17%,27.8154%,100%{opacity:1}19.4615%{opacity:0;animation-timing-function:steps(1,end)}}.layer path:last-child{animation:rim 13s infinite}@keyframes rim{0%,46%,92%,100%{opacity:1}65%{opacity:.4}}}</style>
 <rect width="100%" height="100%" fill="#050805"/>
-<g font-family="Consolas, 'Liberation Mono', 'Courier New', monospace"><rect width="440" height="62" fill="#08120B"/><path d="M0 62h440" stroke="#164B25"/><text x="22" y="39" font-size="21" fill="#00FF41" >&gt;_</text><text x="64" y="39" font-size="20" fill="#D4FFE0" font-weight="bold">DATA TOWERS</text><text x="418" y="38" font-size="15" fill="#6B9F78" text-anchor="end">GITHUB</text><text x="22" y="92" font-size="15" fill="#00FF41" >SHARED LOG SCALE  /  0 — 61</text><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<g font-family="Consolas, 'Liberation Mono', 'Courier New', monospace"><rect width="440" height="62" fill="#08120B"/><path d="M0 62h440" stroke="#164B25"/><text x="22" y="39" font-size="21" fill="#00FF41" >&gt;_</text><text x="64" y="39" font-size="20" fill="#D4FFE0" font-weight="bold">DATA TOWERS</text><text x="418" y="38" font-size="15" fill="#6B9F78" text-anchor="end">GITHUB</text><text x="22" y="92" font-size="15" fill="#00FF41" >SHARED LOG SCALE  /  0 — 66</text><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
     <path d="M20 0H0V20" stroke="#164B25" opacity=".45" fill="none"/></pattern></defs><rect y="117" width="440" height="198" fill="url(#grid)"/><path d="M0 315h440" stroke="#164B25"/><g transform="translate(110 310)"><title>PUBLIC REPOS · 15</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
@@ -21,304 +21,298 @@
     </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k2 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.45"/>
+      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.47"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
     </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k3 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.51"/>
+      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.53"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
     </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k4 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.56"/>
+      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.59"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
     </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k5 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.62"/>
+      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.65"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
     </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k6 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.67"/>
+      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.72"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
     </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k7 ease-out">
-
-      <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
-      <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.73"/>
-      <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
-      <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -90)"><g class="layer" style="--cue:k8 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k9 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k10 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k11 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g opacity="0" class="tick" style="--cue:k12 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g><g opacity="0" class="tick" style="--cue:k13 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k14 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">7</text></g><g opacity="0" class="tick" style="--cue:k15 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">9</text></g><g opacity="0" class="tick" style="--cue:k16 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">10</text></g><g opacity="0" class="tick" style="--cue:k17 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">12</text></g><g opacity="0" class="tick" style="--cue:k18 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">13</text></g><g class="result" style="--cue:k19 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">15</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">PUBLIC REPOS</text></g><g transform="translate(330 310)"><title>ORIGINALS · 11</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k8 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k9 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k10 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g opacity="0" class="tick" style="--cue:k11 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g><g opacity="0" class="tick" style="--cue:k12 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k13 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">7</text></g><g opacity="0" class="tick" style="--cue:k14 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">9</text></g><g opacity="0" class="tick" style="--cue:k15 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">10</text></g><g opacity="0" class="tick" style="--cue:k16 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">12</text></g><g opacity="0" class="tick" style="--cue:k17 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">13</text></g><g class="result" style="--cue:k18 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">15</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">PUBLIC REPOS</text></g><g transform="translate(330 310)"><title>ORIGINALS · 11</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k20 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k19 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k21 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k20 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.40"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k22 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k21 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.47"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k23 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k22 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.53"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k24 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k23 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.59"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k25 ease-out">
+    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k24 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.65"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k26 ease-out">
+    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k25 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.72"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k27 ease-out">
+    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k26 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k28 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k29 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k30 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k31 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g opacity="0" class="tick" style="--cue:k32 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g><g opacity="0" class="tick" style="--cue:k33 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">5</text></g><g opacity="0" class="tick" style="--cue:k34 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k35 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">7</text></g><g opacity="0" class="tick" style="--cue:k36 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">8</text></g><g opacity="0" class="tick" style="--cue:k37 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">9</text></g><g class="result" style="--cue:k38 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">11</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">ORIGINALS</text></g><rect y="362" width="440" height="198" fill="url(#grid)"/><path d="M0 560h440" stroke="#164B25"/><g transform="translate(110 555)"><title>STARS · 4</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k27 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k28 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k29 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k30 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g opacity="0" class="tick" style="--cue:k31 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g><g opacity="0" class="tick" style="--cue:k32 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">5</text></g><g opacity="0" class="tick" style="--cue:k33 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k34 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">7</text></g><g opacity="0" class="tick" style="--cue:k35 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">8</text></g><g opacity="0" class="tick" style="--cue:k36 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">9</text></g><g class="result" style="--cue:k37 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">11</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">ORIGINALS</text></g><rect y="362" width="440" height="198" fill="url(#grid)"/><path d="M0 560h440" stroke="#164B25"/><g transform="translate(110 555)"><title>STARS · 4</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k39 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k38 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k40 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k39 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.44"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k41 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k40 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.54"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k42 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k41 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.64"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k43 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k42 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k44 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k45 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k46 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k47 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k48 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">STARS</text></g><g transform="translate(330 555)"><title>FOLLOWERS · 4</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k43 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k44 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k45 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k46 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k47 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">STARS</text></g><g transform="translate(330 555)"><title>FOLLOWERS · 4</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k49 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k48 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k50 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k49 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.44"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k51 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k50 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.54"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k52 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k51 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.64"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k53 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k52 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k54 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k55 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k56 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k57 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k58 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">FOLLOWERS</text></g><rect y="607" width="440" height="198" fill="url(#grid)"/><path d="M0 805h440" stroke="#164B25"/><g transform="translate(110 800)"><title>FOLLOWING · 4</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k53 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k54 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k55 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k56 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k57 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">FOLLOWERS</text></g><rect y="607" width="440" height="198" fill="url(#grid)"/><path d="M0 805h440" stroke="#164B25"/><g transform="translate(110 800)"><title>FOLLOWING · 4</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k59 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k58 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k60 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k59 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.44"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k61 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k60 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.54"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k62 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k61 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.64"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k63 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k62 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k64 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k65 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k66 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k67 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k68 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">FOLLOWING</text></g><g transform="translate(330 800)"><title>CONTRIBUTIONS · 61</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k63 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k64 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k65 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k66 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k67 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">FOLLOWING</text></g><g transform="translate(330 800)"><title>CONTRIBUTIONS · 66</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k69 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k68 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k70 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k69 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.38"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k71 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k70 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.42"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k72 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k71 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.47"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k73 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k72 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.51"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k74 ease-out">
+    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k73 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.55"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k75 ease-out">
+    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k74 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.59"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k76 ease-out">
+    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k75 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.63"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -90)"><g class="layer" style="--cue:k77 ease-out">
+    </g></g><g transform="translate(-51 -90)"><g class="layer" style="--cue:k76 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.67"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -100)"><g class="layer" style="--cue:k78 ease-out">
+    </g></g><g transform="translate(-51 -100)"><g class="layer" style="--cue:k77 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.72"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -110)"><g class="layer" style="--cue:k79 ease-out">
+    </g></g><g transform="translate(-51 -110)"><g class="layer" style="--cue:k78 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.76"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -120)"><g class="layer" style="--cue:k80 ease-out">
+    </g></g><g transform="translate(-51 -120)"><g class="layer" style="--cue:k79 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k81 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k82 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k83 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">12</text></g><g opacity="0" class="tick" style="--cue:k84 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">18</text></g><g opacity="0" class="tick" style="--cue:k85 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">24</text></g><g opacity="0" class="tick" style="--cue:k86 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">30</text></g><g opacity="0" class="tick" style="--cue:k87 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">36</text></g><g opacity="0" class="tick" style="--cue:k88 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">42</text></g><g opacity="0" class="tick" style="--cue:k89 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">48</text></g><g opacity="0" class="tick" style="--cue:k90 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">54</text></g><g class="result" style="--cue:k91 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">61</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">CONTRIBUTIONS</text></g><rect y="852" width="440" height="198" fill="url(#grid)"/><path d="M0 1050h440" stroke="#164B25"/><g transform="translate(110 1045)"><title>STREAK · DAYS · 3</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k80 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k81 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">6</text></g><g opacity="0" class="tick" style="--cue:k82 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">13</text></g><g opacity="0" class="tick" style="--cue:k83 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">19</text></g><g opacity="0" class="tick" style="--cue:k84 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">26</text></g><g opacity="0" class="tick" style="--cue:k85 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">33</text></g><g opacity="0" class="tick" style="--cue:k86 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">39</text></g><g opacity="0" class="tick" style="--cue:k87 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">46</text></g><g opacity="0" class="tick" style="--cue:k88 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">52</text></g><g opacity="0" class="tick" style="--cue:k89 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">59</text></g><g class="result" style="--cue:k90 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">66</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">CONTRIBUTIONS</text></g><rect y="852" width="440" height="198" fill="url(#grid)"/><path d="M0 1050h440" stroke="#164B25"/><g transform="translate(110 1045)"><title>STREAK · DAYS · 4</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k92 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k91 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k93 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k92 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.44"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k94 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k93 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.54"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k95 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k94 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.64"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k96 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k95 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k97 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k98 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k99 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g class="result" style="--cue:k100 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">STREAK · DAYS</text></g><g transform="translate(330 1045)"><title>BEST · DAYS · 3</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k96 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k97 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k98 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k99 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k100 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">STREAK · DAYS</text></g><g transform="translate(330 1045)"><title>BEST · DAYS · 4</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
     <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k101 ease-out">
@@ -351,81 +345,81 @@
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k106 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k107 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k108 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g class="result" style="--cue:k109 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">BEST · DAYS</text></g><rect y="1097" width="440" height="198" fill="url(#grid)"/><path d="M0 1295h440" stroke="#164B25"/><g transform="translate(110 1290)"><title>PRs OPENED · 0</title>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k106 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k107 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">1</text></g><g opacity="0" class="tick" style="--cue:k108 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">2</text></g><g opacity="0" class="tick" style="--cue:k109 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g class="result" style="--cue:k110 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">BEST · DAYS</text></g><rect y="1097" width="440" height="198" fill="url(#grid)"/><path d="M0 1295h440" stroke="#164B25"/><g transform="translate(110 1290)"><title>PRs OPENED · 0</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#164B25"/>
     <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.35"/><g transform="translate(0 -151)" font-weight="bold"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><text x="0" y="29" font-size="18" fill="#6B9F78" text-anchor="middle">PRs OPENED</text></g><g transform="translate(330 1290)"><title>ISSUES OPENED · 0</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#164B25"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.35"/><g transform="translate(0 -151)" font-weight="bold"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><text x="0" y="29" font-size="18" fill="#6B9F78" text-anchor="middle">ISSUES OPENED</text></g><rect y="1342" width="440" height="198" fill="url(#grid)"/><path d="M0 1540h440" stroke="#164B25"/><g transform="translate(220 1535)"><title>COMMIT CONTRIB. · 38</title>
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.35"/><g transform="translate(0 -151)" font-weight="bold"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><text x="0" y="29" font-size="18" fill="#6B9F78" text-anchor="middle">ISSUES OPENED</text></g><rect y="1342" width="440" height="198" fill="url(#grid)"/><path d="M0 1540h440" stroke="#164B25"/><g transform="translate(220 1535)"><title>COMMIT CONTRIB. · 43</title>
     <path d="M-70 2h112l26 -14H-44Z" fill="#050805" stroke="#164B25" opacity=".75"/>
     <path d="M-66 0h108l24 -12H-42Z" fill="#08120B" stroke="#008F11"/>
-    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k110 ease-out">
+    <path d="M-54 -6H54M0 -12V0" stroke="#008F11" opacity="0.7"/><g transform="translate(-51 -10)"><g class="layer" style="--cue:k111 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.34"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k111 ease-out">
+    </g></g><g transform="translate(-51 -20)"><g class="layer" style="--cue:k112 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.39"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k112 ease-out">
+    </g></g><g transform="translate(-51 -30)"><g class="layer" style="--cue:k113 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.43"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k113 ease-out">
+    </g></g><g transform="translate(-51 -40)"><g class="layer" style="--cue:k114 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.48"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k114 ease-out">
+    </g></g><g transform="translate(-51 -50)"><g class="layer" style="--cue:k115 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.52"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k115 ease-out">
+    </g></g><g transform="translate(-51 -60)"><g class="layer" style="--cue:k116 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.57"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k116 ease-out">
+    </g></g><g transform="translate(-51 -70)"><g class="layer" style="--cue:k117 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.61"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k117 ease-out">
+    </g></g><g transform="translate(-51 -80)"><g class="layer" style="--cue:k118 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.66"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -90)"><g class="layer" style="--cue:k118 ease-out">
+    </g></g><g transform="translate(-51 -90)"><g class="layer" style="--cue:k119 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.70"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -100)"><g class="layer" style="--cue:k119 ease-out">
+    </g></g><g transform="translate(-51 -100)"><g class="layer" style="--cue:k120 ease-out">
 
       <path d="M86 0l16 -8v8l-16 8Z" fill="#003B12" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="0.75"/>
       <path d="M21 8V0M43 8V0M65 8V0" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#008F11" stroke-width="0.8"/>
-    </g></g><g transform="translate(-51 -110)"><g class="layer" style="--cue:k120 ease-out">
+    </g></g><g transform="translate(-51 -110)"><g class="layer" style="--cue:k121 ease-out">
       <path d="M0 0l16 -8h86l-16 8Z" fill="#00FF41"/><path d="M8 0l12 -6h74l-12 6Z" fill="#D4FFE0" opacity=".28"/>
       <path d="M86 0l16 -8v8l-16 8Z" fill="#008F11" stroke="#008F11" stroke-width=".75"/>
       <path d="M0 0h86v8H0Z" fill="#00FF41" opacity="1"/>
       <path d="M21 8V0l16 -8M43 8V0l16 -8M65 8V0l16 -8" fill="none" stroke="#050805" stroke-width="2"/>
       <path d="M0 0h86" stroke="#D4FFE0" stroke-width="1.2"/>
-    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k121 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k122 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">3</text></g><g opacity="0" class="tick" style="--cue:k123 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">7</text></g><g opacity="0" class="tick" style="--cue:k124 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">11</text></g><g opacity="0" class="tick" style="--cue:k125 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">15</text></g><g opacity="0" class="tick" style="--cue:k126 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">19</text></g><g opacity="0" class="tick" style="--cue:k127 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">22</text></g><g opacity="0" class="tick" style="--cue:k128 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">26</text></g><g opacity="0" class="tick" style="--cue:k129 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">30</text></g><g opacity="0" class="tick" style="--cue:k130 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">34</text></g><g class="result" style="--cue:k131 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">38</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">COMMIT CONTRIB.</text></g><text x="22" y="1608" font-size="14" fill="#6B9F78" >Account snapshot · 2026-12-24 22:55 UTC</text><text x="22" y="1631" font-size="14" fill="#6B9F78" >Stars · public originals only</text><text x="22" y="1654" font-size="14" fill="#6B9F78" >Calendar · 2025-12-25 — 2026-12-24</text><text x="22" y="1677" font-size="14" fill="#6B9F78" >GraphQL PRs/issues · 2025-12-25 — 2026-12-24</text><text x="22" y="1700" font-size="14" fill="#6B9F78" >Commit activity · 2025-12-25 — 2026-12-24</text></g>
+    </g></g><g transform="translate(0 -151)" font-weight="bold"><g opacity="0" class="tick" style="--cue:k122 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">0</text></g><g opacity="0" class="tick" style="--cue:k123 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">4</text></g><g opacity="0" class="tick" style="--cue:k124 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">8</text></g><g opacity="0" class="tick" style="--cue:k125 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">12</text></g><g opacity="0" class="tick" style="--cue:k126 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">17</text></g><g opacity="0" class="tick" style="--cue:k127 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">21</text></g><g opacity="0" class="tick" style="--cue:k128 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">25</text></g><g opacity="0" class="tick" style="--cue:k129 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">30</text></g><g opacity="0" class="tick" style="--cue:k130 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">34</text></g><g opacity="0" class="tick" style="--cue:k131 steps(1,end)"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">38</text></g><g class="result" style="--cue:k132 ease-in-out"><text x="0" y="0" font-size="38" fill="#D4FFE0" text-anchor="middle">43</text></g></g><text x="0" y="29" font-size="18" fill="#D4FFE0" text-anchor="middle">COMMIT CONTRIB.</text></g><text x="22" y="1608" font-size="14" fill="#6B9F78" >Account snapshot · 2026-12-25 06:00 UTC</text><text x="22" y="1631" font-size="14" fill="#6B9F78" >Stars · public originals only</text><text x="22" y="1654" font-size="14" fill="#6B9F78" >Calendar · 2025-12-26 — 2026-12-25</text><text x="22" y="1677" font-size="14" fill="#6B9F78" >GraphQL PRs/issues · 2025-12-26 — 2026-12-25</text><text x="22" y="1700" font-size="14" fill="#6B9F78" >Commit activity · 2025-12-26 — 2026-12-25</text></g>
 <rect x=".5" y=".5" width="439" height="1720" fill="none" stroke="#164B25"/>
 </svg>
